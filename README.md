@@ -81,7 +81,7 @@
 
 ## 故事清單
 
-目前共 **33 個故事、994 題**。
+目前共 **33 個故事、1031 題**。
 
 | # | 故事 | 系列／作者 | 題數 | 影片 |
 |---|---|---|---:|---|
@@ -106,24 +106,24 @@
 | 19 | Little Raindrop | Melanie Joyce | 28 | [YouTube](https://www.youtube.com/watch?v=ba9Jot0wix0) |
 | 20 | The Little Snowflake's Journey | Tiny Seasons Club | 23 | [YouTube](https://www.youtube.com/watch?v=PptMtOq_JzI) |
 | 21 | Earth Yay! | Vooks | 33 | [YouTube](https://www.youtube.com/watch?v=Dw5W-72XDg8) |
-| 22 | Elephant Learns to Share | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=hJ3NbADR8nM) |
-| 23 | Koala Makes the Right Choice | Behaviour Matters · Sue Graves | 25 | [YouTube](https://www.youtube.com/watch?v=3C-5IABxqPM) |
-| 24 | Lion's in a Flap | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=A9vqQTTLNk4) |
-| 25 | Croc Needs to Wait | Behaviour Matters · Sue Graves | 27 | [YouTube](https://www.youtube.com/watch?v=xS5Ylhk2BSE) |
-| 26 | Tiger Has a Tantrum | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=JlZajXKgPxU) |
-| 27 | Giraffe Is Left Out | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=nrkZdErgrI0) |
-| 28 | Flamingo Is Brave | Behaviour Matters · Sue Graves | 28 | [YouTube](https://www.youtube.com/watch?v=nTjny5LMT9I) |
-| 29 | Llama Stops Teasing | Behaviour Matters · Sue Graves | 29 | [YouTube](https://www.youtube.com/watch?v=FSEAvAfKg-E) |
-| 30 | Cheetah Learns to Play Nicely | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=KAybAgE_3dw) |
-| 31 | Sloth Gets Busy | Behaviour Matters · Sue Graves | 33 | [YouTube](https://www.youtube.com/watch?v=BqI7mgDmCyI) |
-| 32 | Hippo Owns Up | Behaviour Matters · Sue Graves | 32 | [YouTube](https://www.youtube.com/watch?v=_NPIK6G9_uA) |
-| 33 | Rhino Learns to Be Polite | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=PxqW6xuAm5Q) |
+| 22 | Elephant Learns to Share | Behaviour Matters · Sue Graves | 34 | [YouTube](https://www.youtube.com/watch?v=hJ3NbADR8nM) |
+| 23 | Koala Makes the Right Choice | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=3C-5IABxqPM) |
+| 24 | Lion's in a Flap | Behaviour Matters · Sue Graves | 33 | [YouTube](https://www.youtube.com/watch?v=A9vqQTTLNk4) |
+| 25 | Croc Needs to Wait | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=xS5Ylhk2BSE) |
+| 26 | Tiger Has a Tantrum | Behaviour Matters · Sue Graves | 34 | [YouTube](https://www.youtube.com/watch?v=JlZajXKgPxU) |
+| 27 | Giraffe Is Left Out | Behaviour Matters · Sue Graves | 33 | [YouTube](https://www.youtube.com/watch?v=nrkZdErgrI0) |
+| 28 | Flamingo Is Brave | Behaviour Matters · Sue Graves | 32 | [YouTube](https://www.youtube.com/watch?v=nTjny5LMT9I) |
+| 29 | Llama Stops Teasing | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=FSEAvAfKg-E) |
+| 30 | Cheetah Learns to Play Nicely | Behaviour Matters · Sue Graves | 33 | [YouTube](https://www.youtube.com/watch?v=KAybAgE_3dw) |
+| 31 | Sloth Gets Busy | Behaviour Matters · Sue Graves | 36 | [YouTube](https://www.youtube.com/watch?v=BqI7mgDmCyI) |
+| 32 | Hippo Owns Up | Behaviour Matters · Sue Graves | 35 | [YouTube](https://www.youtube.com/watch?v=_NPIK6G9_uA) |
+| 33 | Rhino Learns to Be Polite | Behaviour Matters · Sue Graves | 32 | [YouTube](https://www.youtube.com/watch?v=PxqW6xuAm5Q) |
 
 ---
 
 ## 選字原則
 
-- 題目答案都在 **英文最常用的 5,000 個字** 以內（依 [wordfreq](https://github.com/rspeer/wordfreq) 字頻排名），以高使用率字彙為主。
+- 題目答案都在 **英文最常用的 5,000 個字** 以內（依 [wordfreq](https://github.com/rspeer/wordfreq) 字頻排名），以高使用率字彙為主；Behaviour Matters 系列及之後新增的故事放寬到 **前 7,000 個字**。
 - 排除 a、the、is 這類過於基本的功能字。
 - 同一個故事中每個單字只出一次題。
 - 中文解釋依照 **該故事中的意思** 撰寫，例如 room 在〈Let's Have a Sleepover!〉是「空間；位置」，在〈Super Rabbit Boy〉是「房間」。
