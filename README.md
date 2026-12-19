@@ -81,7 +81,7 @@
 
 ## 故事清單
 
-目前共 **21 個故事、637 題**。
+目前共 **33 個故事、994 題**。
 
 | # | 故事 | 系列／作者 | 題數 | 影片 |
 |---|---|---|---:|---|
@@ -90,7 +90,7 @@
 | 3 | Super Rabbit Boy Powers Up! (1/3) | Press Start! · Thomas Flintham | 33 | [YouTube](https://www.youtube.com/watch?v=O45fBoww3qE) |
 | 4 | Super Rabbit Boy Powers Up! (2/3) | Press Start! · Thomas Flintham | 37 | [YouTube](https://www.youtube.com/watch?v=RckdxHFBv2k) |
 | 5 | Super Rabbit Boy Powers Up! (3/3) | Press Start! · Thomas Flintham | 30 | [YouTube](https://www.youtube.com/watch?v=0_3_bWEPR3E) |
-| 6 | Can I Have a Turn? | Hello, Hedgehog! · Norm Feuti | 30 | [YouTube](https://www.youtube.com/watch?v=VLvLCbA20Q4) |
+| 6 | Can I Have a Turn? | Hello, Hedgehog! · Norm Feuti | 30 | [YouTube](https://www.youtube.com/watch?v=f09C2tgNZlI) |
 | 7 | Happy Birthday, Hedgehog! | Hello, Hedgehog! · Norm Feuti | 32 | [YouTube](https://www.youtube.com/watch?v=WeZbYycVOsA) |
 | 8 | Let's Go Swimming! | Hello, Hedgehog! · Norm Feuti | 34 | [YouTube](https://www.youtube.com/watch?v=qaAD_cpNuos) |
 | 9 | Who Needs a Checkup? | Hello, Hedgehog! · Norm Feuti | 31 | [YouTube](https://www.youtube.com/watch?v=qeXvx824C0w) |
@@ -106,6 +106,18 @@
 | 19 | Little Raindrop | Melanie Joyce | 28 | [YouTube](https://www.youtube.com/watch?v=ba9Jot0wix0) |
 | 20 | The Little Snowflake's Journey | Tiny Seasons Club | 23 | [YouTube](https://www.youtube.com/watch?v=PptMtOq_JzI) |
 | 21 | Earth Yay! | Vooks | 33 | [YouTube](https://www.youtube.com/watch?v=Dw5W-72XDg8) |
+| 22 | Elephant Learns to Share | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=hJ3NbADR8nM) |
+| 23 | Koala Makes the Right Choice | Behaviour Matters · Sue Graves | 25 | [YouTube](https://www.youtube.com/watch?v=3C-5IABxqPM) |
+| 24 | Lion's in a Flap | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=A9vqQTTLNk4) |
+| 25 | Croc Needs to Wait | Behaviour Matters · Sue Graves | 27 | [YouTube](https://www.youtube.com/watch?v=xS5Ylhk2BSE) |
+| 26 | Tiger Has a Tantrum | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=JlZajXKgPxU) |
+| 27 | Giraffe Is Left Out | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=nrkZdErgrI0) |
+| 28 | Flamingo Is Brave | Behaviour Matters · Sue Graves | 28 | [YouTube](https://www.youtube.com/watch?v=nTjny5LMT9I) |
+| 29 | Llama Stops Teasing | Behaviour Matters · Sue Graves | 29 | [YouTube](https://www.youtube.com/watch?v=FSEAvAfKg-E) |
+| 30 | Cheetah Learns to Play Nicely | Behaviour Matters · Sue Graves | 31 | [YouTube](https://www.youtube.com/watch?v=KAybAgE_3dw) |
+| 31 | Sloth Gets Busy | Behaviour Matters · Sue Graves | 33 | [YouTube](https://www.youtube.com/watch?v=BqI7mgDmCyI) |
+| 32 | Hippo Owns Up | Behaviour Matters · Sue Graves | 32 | [YouTube](https://www.youtube.com/watch?v=_NPIK6G9_uA) |
+| 33 | Rhino Learns to Be Polite | Behaviour Matters · Sue Graves | 30 | [YouTube](https://www.youtube.com/watch?v=PxqW6xuAm5Q) |
 
 ---
 
